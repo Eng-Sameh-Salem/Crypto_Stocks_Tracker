@@ -36,6 +36,13 @@ streamlit run app.py
 python tracker_cli.py --stocks AAPL,MSFT,NVDA --crypto bitcoin,ethereum,solana
 ```
 
+
+# My Project
+
+Here is a screenshot:
+
+![App Screenshot](1.png)
+
 ## Notes
 - No API keys required. Heavy usage might be rate-limited by providers.
 - For stable deployments consider adding retries/backoff and a tiny server cache.
