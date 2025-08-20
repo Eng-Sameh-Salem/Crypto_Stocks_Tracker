@@ -41,7 +41,7 @@ python tracker_cli.py --stocks AAPL,MSFT,NVDA --crypto bitcoin,ethereum,solana
 
 Here is a screenshot:
 
-![App Screenshot](1.png)
+![App Screenshot](1.PNG)
 
 ## Notes
 - No API keys required. Heavy usage might be rate-limited by providers.
